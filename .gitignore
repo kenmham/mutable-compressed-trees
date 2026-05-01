@@ -1,0 +1,7 @@
+*.o
+test_builder
+experiments
+tictactoe
+ttt_viz
+*.dot
+*.png
